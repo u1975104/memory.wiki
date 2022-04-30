@@ -1,0 +1,5 @@
+# EL MENÚ
+- Per l'estil del menú he optat per colors estridents i una petita animació al passar per sobre dels botons. Cada botó té la seva funció onclick amb el controlador que redirigeix al javascript indicat.
+# OPCIONS
+- Per implementar les opcions de la P3 amb el Phaser, en primer lloc, s'han creat unes variables on es desa la dificultat i el nombre de cartes (dins a options.js) que després s'utilitzen a l'arxiu game.js. Per poder-les utilitzar, he afegit les tags <script> a l'arxiu phasergame.html (com un include) de l'arxiu options.js i així poder-les cridar a game.js (també inclòs al phasergame.html). Depenent del nombre de cartes, el array de les cartes canvia. Per fer que siguin aleatòries, al principi de la funció create (dins a game.js) creo un array buit que s'emplena de nombres aleatoris i no repetits del 0 al doble del nombre de cartes (ja que són parelles!) i després creo les imatges i les cartes amb funció d'aquest array aleatori (i el array amb els noms de cada carta). Per incloure la dificultat he fet algo semblant a la P3.
+
